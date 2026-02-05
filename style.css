@@ -143,7 +143,7 @@ h2 {
 
 .transaction {
     display: flex;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
     padding: 1rem 1.2rem;
     margin-bottom: 12px;
@@ -181,7 +181,7 @@ h2 {
     border-right-color: #DC2626;
 }
 
-.transaction.delete-btn {
+.transaction .delete-btn {
     background:none;
     border:none;
     color: #DC2626;
@@ -195,7 +195,7 @@ h2 {
     opacity: 1;
 }
 
-.transaction.delete-btn:hover {
+.transaction .delete-btn:hover {
     background-color: #FEE2E2;
     transform: scale(1.1);
 }
@@ -220,7 +220,7 @@ h2 {
     margin-bottom: 20px;
 }
 
-.label {
+label {
     display: block;
     margin-bottom: 0.5rem;
     color: #4A5568;
